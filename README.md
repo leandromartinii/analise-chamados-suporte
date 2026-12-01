@@ -143,7 +143,7 @@ As imagens abaixo demonstram o funcionamento do projeto e os resultados obtidos 
 
 ### 1. Execução do projeto em Python
 
-![Execução Python](evidencias/execução-python.png)
+![Execução Python](evidencias/execucao-python.png)
 
 ### 2. Banco de dados PostgreSQL
 
