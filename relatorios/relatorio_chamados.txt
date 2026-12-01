@@ -1,0 +1,48 @@
+=======================================================
+RELATORIO DE CHAMADOS - SUPORTE TECNICO
+=======================================================
+
+Projeto: Analise de Chamados de Suporte
+Banco de dados: PostgreSQL
+Linguagem: Python
+Data de geracao: 01/12/2026 11:36:06
+
+1. RESUMO GERAL
+-------------------------------------------------------
+Total de chamados: 12
+Resolvidos: 9
+Pendentes: 2
+Em andamento: 1
+Taxa geral de resolucao: 75.00%
+
+2. CHAMADOS POR CATEGORIA
+-------------------------------------------------------
+Hardware: 4 chamados
+Rede: 4 chamados
+Software: 4 chamados
+
+3. DISTRIBUICAO POR STATUS
+-------------------------------------------------------
+Resolvido: 9 (75.00%)
+Pendente: 2 (16.67%)
+Em andamento: 1 (8.33%)
+
+4. DESEMPENHO DOS TECNICOS
+-------------------------------------------------------
+Ana: 4 resolvidos | Media de resolucao: 2.75 horas
+Pedro: 3 resolvidos | Media de resolucao: 3.50 horas
+Carlos: 2 resolvidos | Media de resolucao: 1.75 horas
+
+5. CHAMADOS NAO RESOLVIDOS
+-------------------------------------------------------
+Chamado 3 | Rede | Alta | Pendente | Tecnico: Carlos
+Chamado 6 | Rede | Media | Em andamento | Tecnico: Pedro
+Chamado 10 | Hardware | Media | Pendente | Tecnico: Carlos
+
+6. ALERTAS DE PRIORIDADE ALTA
+-------------------------------------------------------
+ATENCAO! Chamado 3 | Rede | Pendente | Tecnico: Carlos
+
+=======================================================
+FIM DO RELATORIO
+=======================================================

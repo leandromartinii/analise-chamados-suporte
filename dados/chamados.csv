@@ -1,0 +1,13 @@
+id,data_abertura,categoria,prioridade,status,tempo_resolucao_horas,tecnico
+1,2026-11-01,Hardware,Alta,Resolvido,2.5,Carlos
+2,2026-11-02,Software,Media,Resolvido,1.5,Ana
+3,2026-11-03,Rede,Alta,Pendente,,Carlos
+4,2026-11-04,Hardware,Baixa,Resolvido,3.0,Pedro
+5,2026-11-05,Software,Alta,Resolvido,4.0,Ana
+6,2026-11-06,Rede,Media,Em andamento,,Pedro
+7,2026-11-07,Hardware,Alta,Resolvido,1.0,Carlos
+8,2026-11-08,Software,Baixa,Resolvido,2.0,Ana
+9,2026-11-09,Rede,Alta,Resolvido,5.0,Pedro
+10,2026-11-10,Hardware,Media,Pendente,,Carlos
+11,2026-11-11,Software,Alta,Resolvido,3.5,Ana
+12,2026-11-12,Rede,Baixa,Resolvido,2.5,Pedro
