@@ -136,6 +136,28 @@ Durante o desenvolvimento, foram praticados:
 - Utilização de variáveis de ambiente para proteção de credenciais.
 - Versionamento de código com Git e GitHub.
 
+
+## Evidências de execução
+
+As imagens abaixo demonstram o funcionamento do projeto e os resultados obtidos durante sua execução.
+
+### 1. Execução do projeto em Python
+
+![Execução Python](evidencias/01-execucao-python.png)
+
+### 2. Banco de dados PostgreSQL
+
+![Banco de dados PostgreSQL](evidencias/02-banco-postgresql.png)
+
+### 3. Consultas SQL
+
+![Resultados das consultas SQL](evidencias/03-consultas-sql.png)
+
+### 4. Relatório gerado automaticamente
+
+![Relatório de chamados](evidencias/04-relatorio-gerado.png)
+
+
 ---
 
 **Projeto desenvolvido para fins de aprendizado e composição de portfólio na área de Tecnologia da Informação.**
