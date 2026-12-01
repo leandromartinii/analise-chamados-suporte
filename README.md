@@ -1,99 +1,142 @@
+
 # Análise de Chamados de Suporte Técnico
 
-Projeto desenvolvido em Python e PostgreSQL para registrar, organizar e analisar chamados de suporte técnico, simulando atividades comuns de uma operação de Help Desk e Service Desk.
+Projeto desenvolvido em Python e PostgreSQL para simular a análise de chamados de suporte técnico, utilizando dados fictícios para gerar indicadores e relatórios.
 
 ## Objetivo
 
-Desenvolver uma aplicação que permita analisar chamados técnicos, acompanhar indicadores de atendimento e identificar situações que exigem atenção da equipe de suporte.
+Aplicar conhecimentos de Python, SQL e PostgreSQL em um cenário próximo à rotina de uma equipe de Suporte Técnico, Help Desk ou Service Desk, facilitando o acompanhamento dos chamados e a análise dos atendimentos.
 
 ## Tecnologias utilizadas
 
 - Python
 - PostgreSQL
 - SQL
-- psycopg
-- python-dotenv
+- Psycopg
+- Python-dotenv
+- Git e GitHub
 - CSV
 
 ## Funcionalidades
 
-- Leitura de dados de chamados por meio de arquivo CSV.
-- Importação dos registros para o PostgreSQL.
-- Análise de chamados por categoria e status.
+- Leitura e processamento de arquivos CSV.
+- Importação de chamados para o PostgreSQL.
+- Consultas SQL para análise dos dados.
+- Quantidade de chamados por categoria, prioridade e status.
 - Cálculo da porcentagem de chamados resolvidos.
-- Análise do tempo médio de resolução.
-- Indicadores de desempenho dos técnicos.
-- Identificação de chamados não resolvidos.
-- Alertas para chamados de alta prioridade.
+- Cálculo do tempo médio de resolução.
+- Análise de chamados por técnico.
+- Identificação de chamados pendentes e em andamento.
+- Alertas para chamados pendentes de alta prioridade.
 - Geração automática de relatório em TXT.
 
 ## Estrutura do projeto
 
 ```text
 analise-chamados-suporte/
+│
 ├── dados/
 │   └── chamados.csv
+│
 ├── relatorios/
 │   └── relatorio_chamados.txt
-├── .env
+│
+├── .env.example
 ├── .gitignore
 ├── main.py
-└── requirements.txt
+├── README.md
+├── requirements.txt
+└── schema.sql
 ```
 
-## Como executar
+## Configuração do banco de dados
 
-### 1. Clonar o repositório
+O projeto utiliza PostgreSQL para armazenar e consultar os chamados de suporte técnico.
 
-```bash
-git clone https://github.com/leandromartinii/analise-chamados-suporte
+### 1. Criar o banco de dados
+
+No PostgreSQL, crie um banco de dados com o nome:
+
+```sql
+CREATE DATABASE analise_chamados;
 ```
 
-### 2. Instalar as dependências
+### 2. Criar a tabela
 
-```bash
-pip install -r requirements.txt
-```
+Conecte-se ao banco de dados `analise_chamados` e execute o conteúdo do arquivo `schema.sql`.
 
-### 3. Configurar as variáveis de ambiente
+Esse arquivo cria a tabela `chamados`, com os seguintes campos:
 
-Crie um arquivo `.env` na pasta principal, utilizando como referência o arquivo `.env.example`.
+| Campo | Tipo |
+|---|---|
+| id | INTEGER |
+| data_abertura | DATE |
+| categoria | VARCHAR(50) |
+| prioridade | VARCHAR(20) |
+| status | VARCHAR(30) |
+| tempo_resolucao_horas | NUMERIC(6,2) |
+| tecnico | VARCHAR(100) |
 
-Configure os dados de conexão com o PostgreSQL:
+### 3. Configurar as credenciais
+
+Na pasta principal do projeto, crie um arquivo chamado `.env`.
+
+Utilize o arquivo `.env.example` como modelo e informe suas credenciais locais do PostgreSQL:
 
 ```env
 DB_HOST=localhost
 DB_PORT=5432
 DB_NAME=analise_chamados
 DB_USER=postgres
-DB_PASSWORD=sua_senha
+DB_PASSWORD=sua_senha_aqui
 ```
 
-### 4. Criar o banco de dados
+**Importante:** o arquivo `.env` contém informações confidenciais e não deve ser publicado no GitHub. Ele já está protegido pelo `.gitignore`.
 
-No PostgreSQL, crie um banco chamado `analise_chamados` e a tabela `chamados`, conforme a estrutura utilizada no projeto.
+## Instalação e execução
 
-### 5. Executar a aplicação
+### 1. Instalar as dependências
+
+Com o Python instalado, execute:
+
+```bash
+pip install -r requirements.txt
+```
+
+### 2. Executar o projeto
+
+Na pasta principal do projeto, execute:
 
 ```bash
 python main.py
 ```
 
-O relatório será gerado automaticamente na pasta `relatorios`.
+O programa fará a leitura dos dados, conexão com o PostgreSQL, importação dos chamados, execução das consultas e geração do relatório.
 
-## Resultados da análise
+## Relatórios gerados
 
-O conjunto de dados simulado contém 12 chamados e permite observar indicadores como:
+Após a execução, o projeto gera automaticamente o arquivo:
 
-- 75% dos chamados foram resolvidos.
-- 16,67% permanecem pendentes.
-- 8,33% estão em andamento.
-- Hardware, Software e Rede possuem quatro chamados cada.
+`relatorios/relatorio_chamados.txt`
 
-## Observação
+O relatório apresenta indicadores e informações sobre os chamados analisados.
+
+## Dados utilizados
 
 Os registros utilizados neste projeto são fictícios e foram criados exclusivamente para fins de estudo e demonstração.
 
+## Aprendizados
+
+Durante o desenvolvimento, foram praticados:
+
+- Manipulação de dados com Python.
+- Consultas e análise de dados utilizando SQL.
+- Integração entre Python e PostgreSQL.
+- Organização e estruturação de projetos.
+- Utilização de variáveis de ambiente para proteção de credenciais.
+- Versionamento de código com Git e GitHub.
+
 ---
 
-**Projeto desenvolvido para fins de aprendizado e construção de portfólio na área de Tecnologia da Informação.**
+**Projeto desenvolvido para fins de aprendizado e composição de portfólio na área de Tecnologia da Informação.**
+
