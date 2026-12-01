@@ -46,7 +46,7 @@ analise-chamados-suporte/
 ### 1. Clonar o repositório
 
 ```bash
-git clone [https://github.com/leandromartinii/analise-chamados-suporte]
+git clone https://github.com/leandromartinii/analise-chamados-suporte
 ```
 
 ### 2. Instalar as dependências
